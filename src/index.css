@@ -89,3 +89,19 @@ body,
   width: 100%;
   min-height: 100%;
 }
+
+
+
+@keyframes textShimmer {
+  0% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-text-shimmer {
+  background-size: 250% auto;
+  animation: textShimmer 4s linear infinite;
+}

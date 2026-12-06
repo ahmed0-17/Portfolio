@@ -7,12 +7,13 @@ function About() {
 
   return (
     <div
-      className={`w-full flex flex-col items-center justify-center ${theme === "dark" ? "text-white" : "text-black"
-        }`}
+      className={`w-full flex flex-col items-center justify-center ${
+        theme === "dark" ? "text-white" : "text-black"
+      }`}
     >
       <section
         className="
-        mb-12
+          mb-12
           w-full
           min-h-screen
           flex
@@ -57,7 +58,7 @@ function About() {
           >
             <img
               src={Profile}
-              alt="Ahmed"
+              alt="Ahmed Ali Malik"
               className="
                 w-56
                 sm:w-64
@@ -97,56 +98,52 @@ function About() {
             </h2>
             <p
               className={`
-    body-font
-    text-base
-    sm:text-lg
-    lg:text-lg
-    2xl:text-xl
-    leading-7
-    sm:leading-8
-    2xl:leading-9
-    ${theme === "dark"
-                  ? "text-gray-300"
-                  : "text-gray-600"
-                }
-  `}
+                body-font
+                text-base
+                sm:text-lg
+                lg:text-lg
+                2xl:text-xl
+                leading-7
+                sm:leading-8
+                2xl:leading-9
+                ${theme === "dark" ? "text-gray-300" : "text-gray-600"}
+              `}
             >
-              I'm <strong>Ahmed Ali Malik</strong>, a final-year{" "}
-              <strong>Software Engineering</strong> student and{" "}
-              <strong>Full-Stack Developer</strong> passionate about building
-              modern, responsive, and user-friendly web applications.
+              I'm <strong>Ahmed Ali Malik</strong>, a{" "}
+              <strong>Software Engineering</strong> undergraduate and{" "}
+              <strong>Python Backend &amp; AI Software Engineer</strong>{" "}
+              focused on building scalable backend APIs, relational databases,
+              and modern web applications.
 
               <br />
               <br />
 
-              I work with{" "}
+              On the backend, I build RESTful services with{" "}
               <strong>
-                React.js, JavaScript, Vite, Tailwind CSS, Redux Toolkit,
-                Node.js, Express.js, MongoDB
+                Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, Pydantic,
+                JWT Authentication, and Pytest
               </strong>
-              , and REST APIs to build scalable and interactive web
-              applications with clean and maintainable code.
+              —combining clean architecture with automated testing.
 
               <br />
               <br />
 
-              Alongside web development, I'm expanding my expertise in{" "}
+              On the frontend, I craft responsive user interfaces using{" "}
               <strong>
-                Python, FastAPI, Backend Development, Async Programming,
-                APIs, Testing
+                React.js, JavaScript (ES6+), Redux Toolkit, and Tailwind CSS
               </strong>
-              , and software architecture as I progress toward becoming an{" "}
-              <strong>AI Engineer</strong>.
+              , and have mentored students in core web development fundamentals.
 
               <br />
               <br />
 
-              My long-term goal is to build{" "}
-              <strong>AI-powered SaaS products, RAG systems, and intelligent AI agents</strong>
-              {" "}that combine modern web technologies with Artificial Intelligence
-              to solve real-world problems.
+              Currently, I am focused on{" "}
+              <strong>
+                LLM Engineering, RAG pipelines, and AI agent workflows
+              </strong>{" "}
+              to build practical, AI-powered software products that solve
+              real-world problems.
             </p>
-
 
             {/* Tech Stack */}
             <div
@@ -162,17 +159,17 @@ function About() {
               "
             >
               {[
-                "React",
-                "Node.js",
-                "Express.js",
-                "MongoDB",
-                "JavaScript",
+                "Python",
+                "FastAPI",
+                "PostgreSQL",
+                "SQLAlchemy",
+                "REST APIs",
+                "Pytest",
+                "LLM Engineering",
+                "React.js",
                 "Redux Toolkit",
                 "Tailwind CSS",
-                "REST API",
                 "Git & GitHub",
-                "AI SaaS",
-                "PHP",
               ].map((skill) => (
                 <span
                   key={skill}
@@ -185,9 +182,10 @@ function About() {
                     text-sm
                     2xl:text-base
                     font-medium
-                    ${theme === "dark"
-                      ? "bg-gray-800 text-blue-300"
-                      : "bg-blue-100 text-blue-700"
+                    ${
+                      theme === "dark"
+                        ? "bg-gray-800 text-blue-300"
+                        : "bg-blue-100 text-blue-700"
                     }
                   `}
                 >

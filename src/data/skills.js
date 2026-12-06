@@ -1,97 +1,55 @@
-
 import {
   FaReact,
   FaHtml5,
-  FaBootstrap,
   FaDatabase,
   FaGithub,
   FaPython,
+  FaRobot,
+  FaBrain,
+  FaGitAlt,
 } from "react-icons/fa";
 
 import {
   SiJavascript,
-  SiMongodb,
   SiTailwindcss,
-  SiPhp,
   SiVite,
   SiFastapi,
   SiPostgresql,
   SiPydantic,
-  SiVercel
+  SiVercel,
+  SiSqlalchemy,
+  SiPytest,
+  SiRedux,
 } from "react-icons/si";
-import { TbDatabaseImport } from "react-icons/tb"; // For Alembic
-import { VscVscode } from "react-icons/vsc";
-
-
+import { TbDatabaseImport } from "react-icons/tb";
 import { IoLogoCss3 } from "react-icons/io";
-export const skills = [
-  {
-    name: "HTML",
-    icon: FaHtml5,
-  },
-  {
-    name: "CSS",
-    icon: IoLogoCss3,
-  },
-  {
-    name: "JavaScript",
-    icon: SiJavascript,
-  },
-  {
-    name: "React",
-    icon: FaReact,
-  },
-  {
-    name: "Tailwind CSS",
-    icon: SiTailwindcss,
-  },
-  {
-    name: "Bootstrap",
-    icon: FaBootstrap,
-  },
-  {
-    name:"Python",
-    icon: FaPython,
-  },
-  {
-    name: "FAST API",
-    icon: SiFastapi,
-  },
-   {
-    name: "Pydantic",
-    icon: SiPydantic,
-  },
-  {
-    name: "Alembic ",
-    icon: TbDatabaseImport,
-  },
-  {
-    name: "PostgreSql",
-    icon: SiPostgresql,
-  },
-  {
-    name: "MySQL",
-    icon: FaDatabase,
-  },
 
-  {
-    name: "PHP",
-    icon: SiPhp,
-  },
-  {
-    name: "GitHub",
-    icon: FaGithub,
-  },
-  {
-    name: "Vercel",
-    icon: SiVercel,
-  },
-  {
-    name: "Visual Studio Code",
-    icon: VscVscode,
-  },
-  {
-    name: "Vite",
-    icon: SiVite,
-  }
+export const skills = [
+  // Backend & Databases
+  { name: "Python", icon: FaPython, category: "Backend & Databases" },
+  { name: "FastAPI", icon: SiFastapi, category: "Backend & Databases" },
+  { name: "PostgreSQL", icon: SiPostgresql, category: "Backend & Databases" },
+  { name: "SQLAlchemy", icon: SiSqlalchemy, category: "Backend & Databases" },
+  { name: "Alembic", icon: TbDatabaseImport, category: "Backend & Databases" },
+  { name: "Pydantic", icon: SiPydantic, category: "Backend & Databases" },
+  { name: "Pytest", icon: SiPytest, category: "Backend & Databases" },
+  { name: "MySQL", icon: FaDatabase, category: "Backend & Databases" },
+
+  // AI & LLM Engineering
+  { name: "LLM APIs", icon: FaRobot, category: "AI & LLM Engineering" },
+  { name: "Prompt Engineering", icon: FaBrain, category: "AI & LLM Engineering" },
+
+  // Frontend
+  { name: "React", icon: FaReact, category: "Frontend" },
+  { name: "JavaScript", icon: SiJavascript, category: "Frontend" },
+  { name: "Redux Toolkit", icon: SiRedux, category: "Frontend" },
+  { name: "Tailwind CSS", icon: SiTailwindcss, category: "Frontend" },
+  { name: "HTML5", icon: FaHtml5, category: "Frontend" },
+  { name: "CSS3", icon: IoLogoCss3, category: "Frontend" },
+
+  // Tools & Deployment
+  { name: "Git", icon: FaGitAlt, category: "Tools & Deployment" },
+  { name: "GitHub", icon: FaGithub, category: "Tools & Deployment" },
+  { name: "Vercel", icon: SiVercel, category: "Tools & Deployment" },
+  { name: "Vite", icon: SiVite, category: "Tools & Deployment" },
 ];
